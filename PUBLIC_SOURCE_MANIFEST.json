@@ -9,6 +9,18 @@
       "category": "product-source-or-build-manifest"
     },
     {
+      "path": ".github/CONTRIBUTING.md",
+      "sha256": "74ade348625be324d78f4f781ebf12a610a8f825a273ab600197f86f1fb4a6a6",
+      "bytes": 2281,
+      "category": "reviewed-build-and-ci"
+    },
+    {
+      "path": ".github/SECURITY.md",
+      "sha256": "73ffbf1bb30c50c42bc13aad3f29231debd6ca1060b575134bf946b171ad3da4",
+      "bytes": 1991,
+      "category": "reviewed-build-and-ci"
+    },
+    {
       "path": ".github/dependabot.yml",
       "sha256": "f2a5a37ae64d9e757bf3cf6358f8f940650f6e5c6dc84e0b38fdf248ca7bf475",
       "bytes": 709,
@@ -39,33 +51,9 @@
       "category": "product-source-or-build-manifest"
     },
     {
-      "path": ".vscode/extensions.json",
-      "sha256": "13bdd158bcdca327a5b84fe28c6c5a35238af710b43d4fc53ebf5e4b4380fa93",
-      "bytes": 78,
-      "category": "product-source-or-build-manifest"
-    },
-    {
-      "path": ".vscode/settings.json",
-      "sha256": "429bbffe21643542a492c4a617e0084146baa50b504385c7a29c6311a34e92d6",
-      "bytes": 89,
-      "category": "product-source-or-build-manifest"
-    },
-    {
       "path": "CHANGELOG.md",
-      "sha256": "2ef86431a19a58d37bf80e9d6884c9d902fe076371c6ac993bd17800032ff7b2",
-      "bytes": 47532,
-      "category": "public-documentation"
-    },
-    {
-      "path": "CODE_OF_CONDUCT.md",
-      "sha256": "7e96e46b4b380023870b57578c9c6615b7068bc821923a6fff1bb51cbfa50ab2",
-      "bytes": 4955,
-      "category": "public-documentation"
-    },
-    {
-      "path": "CONTRIBUTING.md",
-      "sha256": "ea74efe678bdec135ea44c8944431a239aed5cbb5bab98f97069a748bf6636fa",
-      "bytes": 2238,
+      "sha256": "7c46adbbee7a9aeb1314e10e589dd575b619161f2601d00e4e23142834d16677",
+      "bytes": 47775,
       "category": "public-documentation"
     },
     {
@@ -75,40 +63,16 @@
       "category": "license-and-attribution"
     },
     {
-      "path": "MODIFICATIONS.md",
-      "sha256": "33735dcfd2a17c9a52d125c9fff766b42b9c6de03b1ee59e661161f563233f0d",
-      "bytes": 1227,
-      "category": "public-documentation"
-    },
-    {
       "path": "NOTICE",
-      "sha256": "6f424cad669b1dfcd76e63e951f2f348f77923a176a742ea56f0f51ff268f96f",
-      "bytes": 1292,
+      "sha256": "72cc8a1a8254b53ff2cce6458f4c6f3795af7b51a8e7bfb49ca0673b0a2812b4",
+      "bytes": 1297,
       "category": "license-and-attribution"
-    },
-    {
-      "path": "PUBLICATION_POLICY.md",
-      "sha256": "574896cf57512020bf0cc7118a07319cfe33a8c22fba04c19eddd3be7ddee8d3",
-      "bytes": 1319,
-      "category": "public-documentation"
     },
     {
       "path": "README.md",
-      "sha256": "82efabfc5448c8f00124a6c16872b5767f96ab69075a39da53241965fc8b13ed",
-      "bytes": 9747,
+      "sha256": "1d2a081992879e0d3a2dcccecbefcffe7506ac2342ddc9ba9ecc9843b056661f",
+      "bytes": 11526,
       "category": "public-documentation"
-    },
-    {
-      "path": "SECURITY.md",
-      "sha256": "73ffbf1bb30c50c42bc13aad3f29231debd6ca1060b575134bf946b171ad3da4",
-      "bytes": 1991,
-      "category": "public-documentation"
-    },
-    {
-      "path": "THIRD-PARTY-LICENSES.md",
-      "sha256": "ddf053cd1d18f1617e7f5cac16d4f06a702ee542692fdbac50a977a5fb12fa27",
-      "bytes": 7936,
-      "category": "license-and-attribution"
     },
     {
       "path": "api/error-codes.txt",
@@ -129,10 +93,22 @@
       "category": "product-source-or-build-manifest"
     },
     {
-      "path": "default.nix",
-      "sha256": "3f46dd97e882bbff7a97a61465dcf9a79cbc558d84d5240ede4b0867b67feb55",
-      "bytes": 180,
-      "category": "product-source-or-build-manifest"
+      "path": "docs/MODIFICATIONS.md",
+      "sha256": "33735dcfd2a17c9a52d125c9fff766b42b9c6de03b1ee59e661161f563233f0d",
+      "bytes": 1227,
+      "category": "public-documentation"
+    },
+    {
+      "path": "docs/PUBLICATION_POLICY.md",
+      "sha256": "574896cf57512020bf0cc7118a07319cfe33a8c22fba04c19eddd3be7ddee8d3",
+      "bytes": 1319,
+      "category": "public-documentation"
+    },
+    {
+      "path": "docs/THIRD-PARTY-LICENSES.md",
+      "sha256": "ddf053cd1d18f1617e7f5cac16d4f06a702ee542692fdbac50a977a5fb12fa27",
+      "bytes": 7936,
+      "category": "license-and-attribution"
     },
     {
       "path": "docs/guide/README.md",
@@ -364,8 +340,8 @@
     },
     {
       "path": "package.json",
-      "sha256": "5bae053d5cbde8fed0669bbfb04a9a608d600fd3f38ae79f6073e56996e91fc8",
-      "bytes": 3931,
+      "sha256": "bf99b7e2d3351c39674bba20cc56d5a8bfedac74c4adc2fdd3715c8db4237b01",
+      "bytes": 3936,
       "category": "product-source-or-build-manifest"
     },
     {
