@@ -23,7 +23,7 @@
 
 ## What is this
 
-`@zrzur/sdk` is the official library for building [Zrzur](https://zrzur.com) bots and apps in JavaScript and TypeScript. It talks to the [Zrzur backend](https://github.com/zrzur/backend) over HTTP and WebSocket. The [web app](https://github.com/zrzur/web) is built on its reactive client, and games on the same computer tell the [desktop app](https://github.com/zrzur/desktop) what the person is doing through its `rpc` entry point. It works with zrzur.com and with any instance run from [self-hosted](https://github.com/zrzur/self-hosted).
+`@zrzur/sdk` is the official library for building [Zrzur](https://zrzur.com) bots and apps in JavaScript and TypeScript. It talks to the [Zrzur backend](https://github.com/zrzur/backend) over HTTP and WebSocket. The [web app](https://github.com/zrzur/web) is built on its reactive client, and games on the same computer tell the [desktop app](https://github.com/zrzur/native) what the person is doing through its `rpc` entry point. It works with zrzur.com and with any instance run from [self-hosted](https://github.com/zrzur/self-hosted).
 
 ## Features
 
@@ -205,4 +205,4 @@ See [NOTICE](NOTICE) and [MODIFICATIONS.md](MODIFICATIONS.md).
 - Developers: https://developers.zrzur.com
 - Official server: https://zrzur.cc/zrzur
 - Issues: https://github.com/zrzur/sdk-js/issues
-- Other repositories: [backend](https://github.com/zrzur/backend) · [web](https://github.com/zrzur/web) · [desktop](https://github.com/zrzur/desktop) · [mobile](https://github.com/zrzur/mobile) · [self-hosted](https://github.com/zrzur/self-hosted) · [website](https://github.com/zrzur/website)
+- Other repositories: [backend](https://github.com/zrzur/backend) · [web](https://github.com/zrzur/web) · [native](https://github.com/zrzur/native) · [mobile](https://github.com/zrzur/mobile) · [self-hosted](https://github.com/zrzur/self-hosted) · [website](https://github.com/zrzur/website)
