@@ -478,8 +478,8 @@
     },
     {
       "path": "src/bot/events.ts",
-      "sha256": "3f7484b961ed4b106c2ac6cd90d3ade09e266b2f0794952bfc640cf5d1cd489e",
-      "bytes": 28307,
+      "sha256": "545fa37419e8543b07fcf945bbd43564b240407cd9dbe49366275dc2cf18c255",
+      "bytes": 28595,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -1090,8 +1090,8 @@
     },
     {
       "path": "test/unit/client-structures.test.mjs",
-      "sha256": "99b2d37e6c60e6d523ce2beac45a7a7b1812cbad9d78aeac62041d1633b6fa77",
-      "bytes": 29431,
+      "sha256": "3e428a6638e3c26c21252aaa1720f13a1f78dc4cf70db7be6d24bacafcd97de0",
+      "bytes": 30332,
       "category": "synthetic-test-source-or-fixture"
     },
     {
